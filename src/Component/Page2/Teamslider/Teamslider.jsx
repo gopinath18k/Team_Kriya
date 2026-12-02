@@ -38,7 +38,7 @@ const slides = [
   {
     src: gokulImg,
     title: 'Gokul',
-    subtitle1: '(Ads Specialist )',
+    subtitle1: '(Ads,AEO&GEO Specialist )',
     subtitle2: 'Testing ideas until the numbers finally start making sense'
   },
   {
