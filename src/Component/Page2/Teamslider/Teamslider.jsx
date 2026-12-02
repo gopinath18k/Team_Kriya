@@ -14,7 +14,6 @@ import preethishImg from '../../../images/Preethish.webp';
 import allenImg from '../../../images/Allen.webp';
 import abijithImg from '../../../images/Abijith.webp';
 import matheshKumarImg from '../../../images/Mathesh Kumar.webp';
-import mathivathananImg from '../../../images/Mathivathanan.webp';
 import gopinathImg from '../../../images/Gopinath.webp';
 
 const slides = [
@@ -71,12 +70,6 @@ const slides = [
     title: 'Mathesh Kumar',
     subtitle1: '(Web Developer)',
     subtitle2: 'Debugging today for a smoother tomorrow'
-  },
-  {
-    src: mathivathananImg,
-    title: 'Mathivathanan',
-    subtitle1: '(Web Developer)',
-    subtitle2: 'Building websites that work… after arguing with the code'
   },
   {
     src: gopinathImg,

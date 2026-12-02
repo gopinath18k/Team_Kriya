@@ -113,7 +113,7 @@ const Reachus = () => {
                         <iframe
                             title="Team Kriya Office Location Map"
                             className={`mapee ${mapVisible ? 'visible' : ''}`}
-                            src="https://www.google.com/maps?q=38,+3rd+Cross+East,+Extension,+Vadavalli,+Sivakami+Nagar,+Coimbatore,+Tamil+Nadu+641007&output=embed"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.2748765252377!2d76.91061295467293!3d11.017991220103795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x275489eeb28f2419%3A0x5b9b13955026b9d!2sKriya%20%26%20Reeths!5e0!3m2!1sen!2sin!4v1796118255097!5m2!1sen!2sin"
                             width="570"
                             height="420"
                             allowFullScreen=""
