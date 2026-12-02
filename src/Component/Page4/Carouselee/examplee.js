@@ -100,6 +100,9 @@ import ssv1 from "../../../images/ssv 1.webp";
 import ssv2 from "../../../images/ssv 2.webp";
 import gr1 from "../../../images/gr 1.webp";
 import gr2 from "../../../images/gr 2.webp";
+import myVillage1 from "./My_Village/My_Village (1).webp";
+import myVillage2 from "./My_Village/My_Village (2).webp";
+import myVillage3 from "./My_Village/My_Village (3).webp";
 import Swasthik from "./resource/Swasthik";
 import Reva from "./resource/Reva";
 import KK from "./resource/Kk";
@@ -264,6 +267,18 @@ const slides = [
             </div>
             <div className="col-6 poster-padding-col">
               <img className="design-img" src={gr2} alt="graphic design company in coimbatore" />
+            </div>
+          </div>
+
+          <div className="row second-row">
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
+            </div>
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
+            </div>
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
             </div>
           </div>
           
