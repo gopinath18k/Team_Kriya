@@ -122,6 +122,17 @@ const slides = [
       <div className="key-2">
         <div className="webdesign-section">
           <div className="row first-row">
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
+            </div>
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
+            </div>
+            <div className="col-4 poster-padding-col">
+              <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
+            </div>
+          </div>
+          <div className="row second-row">
             <div className="col-6 col-sm-3 order-sm-2 order-1 poster-padding-col">
               <img className="web-img" src={trimaia1} alt="website development company in coimbatore" />
             </div>
@@ -267,18 +278,6 @@ const slides = [
             </div>
             <div className="col-6 poster-padding-col">
               <img className="design-img" src={gr2} alt="graphic design company in coimbatore" />
-            </div>
-          </div>
-
-          <div className="row second-row">
-            <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
-            </div>
-            <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
-            </div>
-            <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
             </div>
           </div>
           
