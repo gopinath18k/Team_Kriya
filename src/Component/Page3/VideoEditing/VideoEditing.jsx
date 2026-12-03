@@ -244,7 +244,7 @@ const VideoEditing = () => {
           </div>
 
           <h1 className="smm-hero-title">
-            Branding Agency in <br /> Coimbatore
+            Video Editing Service in <br /> Coimbatore
           </h1>
 
           <p className="smm-hero-desc">

@@ -122,6 +122,17 @@ import Aarudhra from "./resource/Aarudhra";
 import GoodHomes from "./resource/GoodHomes";
 import Horizon from "./resource/Horizon";
 
+const CaseStudyCard = ({ to, title, src, alt }) => (
+  <Link to={to} className="gd-case-study-link" title={title}>
+    <img className="design-img" src={src} alt={alt} />
+    <div className="gd-case-study-overlay">
+      <span className="gd-case-study-btn">
+        Case Study <span aria-hidden="true">→</span>
+      </span>
+    </div>
+  </Link>
+);
+
 const slides = [
   {
     key: 1,
@@ -130,100 +141,90 @@ const slides = [
         <div className="webdesign-section">
           <div className="row first-row">
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/my-village-eco-rural-resort-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View My Village Eco Rural Resort Case Study"
-              >
-                <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
-              </Link>
+                src={myVillage1}
+                alt="My Village graphic design in coimbatore"
+              />
             </div>
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/my-village-eco-rural-resort-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View My Village Eco Rural Resort Case Study"
-              >
-                <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
-              </Link>
+                src={myVillage2}
+                alt="My Village graphic design in coimbatore"
+              />
             </div>
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/my-village-eco-rural-resort-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View My Village Eco Rural Resort Case Study"
-              >
-                <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
-              </Link>
+                src={myVillage3}
+                alt="My Village graphic design in coimbatore"
+              />
             </div>
           </div>
           <div className="row second-row">
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/sky-kapture-interior-design-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Sky Kapture Interior Design Case Study"
-              >
-                <img className="design-img" src={skyKapture1} alt="Sky Kapture interior design graphic design in coimbatore" />
-              </Link>
+                src={skyKapture1}
+                alt="Sky Kapture interior design graphic design in coimbatore"
+              />
             </div>
             <div className="col-8 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/sky-kapture-interior-design-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Sky Kapture Interior Design Case Study"
-              >
-                <img className="design-img" src={skyKapture2} alt="Sky Kapture interior design graphic design banner in coimbatore" />
-              </Link>
+                src={skyKapture2}
+                alt="Sky Kapture interior design graphic design banner in coimbatore"
+              />
             </div>
           </div>
           <div className="row first-row">
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/horizon-builders-construction-architecture-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Horizon Builders Construction & Architecture Case Study"
-              >
-                <img className="design-img" src={horizonBuilders1} alt="Horizon Builders construction and interior graphic design in coimbatore" />
-              </Link>
+                src={horizonBuilders1}
+                alt="Horizon Builders construction and interior graphic design in coimbatore"
+              />
             </div>
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/horizon-builders-construction-architecture-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Horizon Builders Construction & Architecture Case Study"
-              >
-                <img className="design-img" src={horizonBuilders2} alt="Horizon Builders construction milestone graphic design in coimbatore" />
-              </Link>
+                src={horizonBuilders2}
+                alt="Horizon Builders construction milestone graphic design in coimbatore"
+              />
             </div>
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/horizon-builders-construction-architecture-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Horizon Builders Construction & Architecture Case Study"
-              >
-                <img className="design-img" src={horizonBuilders3} alt="Horizon Builders home theatre interior graphic design in coimbatore" />
-              </Link>
+                src={horizonBuilders3}
+                alt="Horizon Builders home theatre interior graphic design in coimbatore"
+              />
             </div>
           </div>
           <div className="row second-row">
             <div className="col-8 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/sandnest-consortium-architecture-interior-design-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Sandnest Consortium Case Study"
-              >
-                <img className="design-img" src={sandnest1} alt="Sandnest Consortium architecture and interior graphic design banner in coimbatore" />
-              </Link>
+                src={sandnest1}
+                alt="Sandnest Consortium architecture and interior graphic design banner in coimbatore"
+              />
             </div>
             <div className="col-4 poster-padding-col">
-              <Link
+              <CaseStudyCard
                 to="/sandnest-consortium-architecture-interior-design-digital-marketing-case-study"
-                style={{ display: "block", width: "100%", height: "100%" }}
                 title="View Sandnest Consortium Case Study"
-              >
-                <img className="design-img" src={sandnest2} alt="Sandnest Consortium interior graphic design in coimbatore" />
-              </Link>
+                src={sandnest2}
+                alt="Sandnest Consortium interior graphic design in coimbatore"
+              />
             </div>
           </div>
           <div className="row second-row">
