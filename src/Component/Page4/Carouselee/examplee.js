@@ -103,6 +103,13 @@ import gr2 from "../../../images/gr 2.webp";
 import myVillage1 from "./My_Village/My_Village (1).webp";
 import myVillage2 from "./My_Village/My_Village (2).webp";
 import myVillage3 from "./My_Village/My_Village (3).webp";
+import skyKapture1 from "./Sky_Kapture/Sky Kapture 1.webp";
+import skyKapture2 from "./Sky_Kapture/Sky Kapture 2.webp";
+import horizonBuilders1 from "./Horizon_Builders/Horizon Builders (1).webp";
+import horizonBuilders2 from "./Horizon_Builders/Horizon Builders (2).webp";
+import horizonBuilders3 from "./Horizon_Builders/Horizon Builders (3).webp";
+import sandnest1 from "./Sandnest/Sandnest -1.webp";
+import sandnest2 from "./Sandnest/Sandnest -2.webp";
 import Swasthik from "./resource/Swasthik";
 import Reva from "./resource/Reva";
 import KK from "./resource/Kk";
@@ -123,13 +130,100 @@ const slides = [
         <div className="webdesign-section">
           <div className="row first-row">
             <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
+              <Link
+                to="/my-village-eco-rural-resort-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View My Village Eco Rural Resort Case Study"
+              >
+                <img className="design-img" src={myVillage1} alt="My Village graphic design in coimbatore" />
+              </Link>
             </div>
             <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
+              <Link
+                to="/my-village-eco-rural-resort-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View My Village Eco Rural Resort Case Study"
+              >
+                <img className="design-img" src={myVillage2} alt="My Village graphic design in coimbatore" />
+              </Link>
             </div>
             <div className="col-4 poster-padding-col">
-              <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
+              <Link
+                to="/my-village-eco-rural-resort-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View My Village Eco Rural Resort Case Study"
+              >
+                <img className="design-img" src={myVillage3} alt="My Village graphic design in coimbatore" />
+              </Link>
+            </div>
+          </div>
+          <div className="row second-row">
+            <div className="col-4 poster-padding-col">
+              <Link
+                to="/sky-kapture-interior-design-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Sky Kapture Interior Design Case Study"
+              >
+                <img className="design-img" src={skyKapture1} alt="Sky Kapture interior design graphic design in coimbatore" />
+              </Link>
+            </div>
+            <div className="col-8 poster-padding-col">
+              <Link
+                to="/sky-kapture-interior-design-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Sky Kapture Interior Design Case Study"
+              >
+                <img className="design-img" src={skyKapture2} alt="Sky Kapture interior design graphic design banner in coimbatore" />
+              </Link>
+            </div>
+          </div>
+          <div className="row first-row">
+            <div className="col-4 poster-padding-col">
+              <Link
+                to="/horizon-builders-construction-architecture-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Horizon Builders Construction & Architecture Case Study"
+              >
+                <img className="design-img" src={horizonBuilders1} alt="Horizon Builders construction and interior graphic design in coimbatore" />
+              </Link>
+            </div>
+            <div className="col-4 poster-padding-col">
+              <Link
+                to="/horizon-builders-construction-architecture-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Horizon Builders Construction & Architecture Case Study"
+              >
+                <img className="design-img" src={horizonBuilders2} alt="Horizon Builders construction milestone graphic design in coimbatore" />
+              </Link>
+            </div>
+            <div className="col-4 poster-padding-col">
+              <Link
+                to="/horizon-builders-construction-architecture-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Horizon Builders Construction & Architecture Case Study"
+              >
+                <img className="design-img" src={horizonBuilders3} alt="Horizon Builders home theatre interior graphic design in coimbatore" />
+              </Link>
+            </div>
+          </div>
+          <div className="row second-row">
+            <div className="col-8 poster-padding-col">
+              <Link
+                to="/sandnest-consortium-architecture-interior-design-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Sandnest Consortium Case Study"
+              >
+                <img className="design-img" src={sandnest1} alt="Sandnest Consortium architecture and interior graphic design banner in coimbatore" />
+              </Link>
+            </div>
+            <div className="col-4 poster-padding-col">
+              <Link
+                to="/sandnest-consortium-architecture-interior-design-digital-marketing-case-study"
+                style={{ display: "block", width: "100%", height: "100%" }}
+                title="View Sandnest Consortium Case Study"
+              >
+                <img className="design-img" src={sandnest2} alt="Sandnest Consortium interior graphic design in coimbatore" />
+              </Link>
             </div>
           </div>
           <div className="row second-row">

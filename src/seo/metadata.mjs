@@ -371,6 +371,58 @@ export const metadataMap = {
     breadcrumbName: 'SEO Services Guide',
     priority: '0.6',
     changefreq: 'monthly'
+  },
+  '/my-village-eco-rural-resort-digital-marketing-case-study': {
+    title: 'My Village Eco Rural Resort Digital Marketing Case Study | Team Kriya',
+    description:
+      'Explore how Team Kriya used Meta Ads and social media marketing for My Village Eco Rural Resort in Anaikatti, Coimbatore, generating 2,297 lead form submissions at ₹30.71 per lead.',
+    keywords:
+      'my village eco rural resort digital marketing case study, resort digital marketing case study, meta ads case study coimbatore, hospitality lead generation',
+    ogType: 'article',
+    pageType: 'CaseStudyPage',
+    breadcrumbParent: '/portfolio',
+    breadcrumbName: 'My Village Case Study',
+    priority: '0.8',
+    changefreq: 'monthly'
+  },
+  '/sky-kapture-interior-design-digital-marketing-case-study': {
+    title: 'Sky Kapture Interior Design Digital Marketing Case Study | Team Kriya',
+    description:
+      'Explore how Team Kriya helped Sky Kapture generate 207 residential and commercial interior enquiries through Meta Ads, with ₹16,663.26 spent at an average cost of ₹80.50 per lead.',
+    keywords:
+      'interior design digital marketing case study, sky kapture case study, meta ads lead generation interior design, digital marketing agency coimbatore',
+    ogType: 'article',
+    pageType: 'CaseStudyPage',
+    breadcrumbParent: '/portfolio',
+    breadcrumbName: 'Sky Kapture Case Study',
+    priority: '0.8',
+    changefreq: 'monthly'
+  },
+  '/horizon-builders-construction-architecture-digital-marketing-case-study': {
+    title: 'Construction Digital Marketing Case Study | Meta Ads & Lead Generation',
+    description:
+      'Explore how Team Kriya generated 451 construction and architecture lead form submissions for Horizon Builders in Coimbatore, with ₹23,209.42 spent at an average cost of ₹51.46 per lead.',
+    keywords:
+      'horizon builders case study, construction digital marketing case study, architecture meta ads coimbatore, construction lead generation',
+    ogType: 'article',
+    pageType: 'CaseStudyPage',
+    breadcrumbParent: '/portfolio',
+    breadcrumbName: 'Horizon Builders Case Study',
+    priority: '0.8',
+    changefreq: 'monthly'
+  },
+  '/sandnest-consortium-architecture-interior-design-digital-marketing-case-study': {
+    title: 'Architecture & Interior Design Digital Marketing Case Study | Meta Ads',
+    description:
+      'Explore how Team Kriya helped Sandnest Consortium generate 264 lead form submissions through Meta Ads, with ₹45,895.54 spent at an average cost of ₹173.85 per lead, alongside social media marketing and website development.',
+    keywords:
+      'sandnest consortium case study, architecture digital marketing case study, interior design meta ads coimbatore, website development case study',
+    ogType: 'article',
+    pageType: 'CaseStudyPage',
+    breadcrumbParent: '/portfolio',
+    breadcrumbName: 'Sandnest Case Study',
+    priority: '0.8',
+    changefreq: 'monthly'
   }
 };
 
@@ -430,6 +482,179 @@ const LOCAL_FAQS = [
       'We employ advanced tracking tools including Google Analytics 4 (GA4), Google Search Console, Meta Pixel, and custom conversion tracking dashboards. You receive transparent weekly and monthly reporting covering ROAS, cost per lead (CPL), organic impressions, keyword rankings, and clear actionable growth insights.'
   }
 ];
+
+const MY_VILLAGE_CASE_STUDY_FAQS = [
+  {
+    question: 'How did Team Kriya help My Village Eco Rural Resort?',
+    answer:
+      'We manage social media marketing and Meta advertising, focusing on online visibility, resort experience content, and lead generation through Instant Lead Forms.'
+  },
+  {
+    question: 'How many leads did the resort generate through Meta Ads?',
+    answer:
+      'Five supplied campaign reports recorded 2,297 combined lead form submissions, with a blended reported cost per lead of ₹30.71.'
+  },
+  {
+    question: 'How much did the Meta campaigns cost?',
+    answer:
+      'The combined reported advertising spend across the five campaigns was ₹70,531.79.'
+  },
+  {
+    question: 'How many views did the resort receive?',
+    answer:
+      'The Meta Business Suite overview recorded 2.8 million views from 1 January to 12 November 2026, across combined organic and paid activity.'
+  },
+  {
+    question: 'Can Meta Ads help resorts generate booking enquiries?',
+    answer:
+      "Meta Ads can promote accommodation, packages and experiences to selected audiences. Instant Lead Forms can capture enquiry details. Actual bookings depend on lead quality, follow-up, availability and the resort's sales process."
+  }
+];
+
+const SKY_KAPTURE_CASE_STUDY_FAQS = [
+  {
+    question: "What was the client's primary marketing objective?",
+    answer:
+      "To generate residential and commercial interior enquiries while strengthening Sky Kapture's digital presence and showcasing its project portfolio."
+  },
+  {
+    question: 'What digital marketing services did Team Kriya provide?',
+    answer:
+      'Meta Ads, Social Media Management, Content Creation, Reels & Video Editing, Branding, Graphic Design, Photography & Videography, and portfolio website development.'
+  },
+  {
+    question: 'What strategy did Team Kriya implement?',
+    answer:
+      "Separate Meta lead-generation campaigns were used for residential and commercial audiences. Social media focused on project works and branding, while a portfolio website presented the brand's work online."
+  },
+  {
+    question: 'What results did the campaigns achieve?',
+    answer:
+      'The two supplied reports recorded 207 form submissions, with ₹16,663.26 in reported ad spend and a weighted average CPL of ₹80.50.'
+  },
+  {
+    question: 'How was campaign performance measured?',
+    answer:
+      'Paid campaign performance was assessed using form submissions, advertising spend and cost per lead. Social analytics and downstream business conversions were not available for this case study.'
+  }
+];
+
+const HORIZON_BUILDERS_CASE_STUDY_FAQS = [
+  {
+    question: "What was the client's primary marketing objective?",
+    answer:
+      "To generate enquiries for Horizon Builders' residential construction, architectural design, and commercial construction services in Coimbatore and surrounding areas."
+  },
+  {
+    question: 'What digital marketing services did Team Kriya provide?',
+    answer:
+      'The initial project brief listed Meta Ads, social media management, content creation, reels, and video editing. The performance evidence supplied for this case study covers Meta Ads lead generation.'
+  },
+  {
+    question: 'What strategy did Team Kriya implement?',
+    answer:
+      'Separate Meta advertising campaigns were run for residential construction, architecture, and commercial construction, with Meta Instant Forms used to collect enquiries.'
+  },
+  {
+    question: 'What results did the campaigns achieve?',
+    answer:
+      'The three supplied reports recorded 451 form submissions, with ₹23,209.42 in reported ad spend and a weighted average CPL of ₹51.46.'
+  },
+  {
+    question: 'How was campaign performance measured?',
+    answer:
+      'Performance was assessed using the reported form submission count, advertising spend, and cost per lead for each campaign. Qualified leads, bookings, and revenue were not available for analysis.'
+  }
+];
+
+const SANDNEST_CASE_STUDY_FAQS = [
+  {
+    question: "What was the client's primary marketing objective?",
+    answer:
+      'The primary objective was to generate business enquiries for Sandnest Consortium through Meta Ads.'
+  },
+  {
+    question: 'What digital marketing services did Team Kriya provide?',
+    answer:
+      'Meta Ads, social media management, content creation, reels and video editing, website development, and photography/videography.'
+  },
+  {
+    question: 'What strategy did Team Kriya implement?',
+    answer:
+      'Team Kriya managed Meta Ads for lead generation, showcased project work and branding through social content, and designed and developed the complete company website.'
+  },
+  {
+    question: 'What results did the campaigns achieve?',
+    answer:
+      'The three separate campaign reports recorded 264 form submissions, ₹45,895.54 in reported ad spend, and a weighted average CPL of ₹173.85.'
+  },
+  {
+    question: 'How was campaign performance measured?',
+    answer:
+      'Performance was measured using the supplied Meta Ads form submission counts, advertising spend, and cost per lead. Qualified leads, bookings, and revenue were not available.'
+  }
+];
+
+const CASE_STUDY_SCHEMAS = {
+  '/my-village-eco-rural-resort-digital-marketing-case-study': {
+    headline: 'My Village Eco Rural Resort Digital Marketing Case Study',
+    about: {
+      '@type': 'Resort',
+      name: 'My Village Eco Rural Resort',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Anaikatti, Coimbatore',
+        addressRegion: 'Tamil Nadu',
+        addressCountry: 'IN'
+      }
+    },
+    faqs: MY_VILLAGE_CASE_STUDY_FAQS
+  },
+  '/sky-kapture-interior-design-digital-marketing-case-study': {
+    headline: 'Sky Kapture Interior Design Digital Marketing Case Study',
+    about: {
+      '@type': 'LocalBusiness',
+      name: 'Sky Kapture',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Civil Aerodrome Post',
+        addressLocality: 'Coimbatore',
+        addressRegion: 'Tamil Nadu',
+        postalCode: '641014',
+        addressCountry: 'IN'
+      }
+    },
+    faqs: SKY_KAPTURE_CASE_STUDY_FAQS
+  },
+  '/horizon-builders-construction-architecture-digital-marketing-case-study': {
+    headline: 'Horizon Builders—Construction & Architecture Digital Marketing Case Study',
+    about: {
+      '@type': 'LocalBusiness',
+      name: 'Horizon Builders',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Coimbatore',
+        addressRegion: 'Tamil Nadu',
+        addressCountry: 'IN'
+      }
+    },
+    faqs: HORIZON_BUILDERS_CASE_STUDY_FAQS
+  },
+  '/sandnest-consortium-architecture-interior-design-digital-marketing-case-study': {
+    headline: 'Sandnest Consortium – Architecture & Interior Design Digital Marketing Case Study',
+    about: {
+      '@type': 'LocalBusiness',
+      name: 'Sandnest Consortium',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Coimbatore',
+        addressRegion: 'Tamil Nadu',
+        addressCountry: 'IN'
+      }
+    },
+    faqs: SANDNEST_CASE_STUDY_FAQS
+  }
+};
 
 function buildBreadcrumbs(path, meta) {
   const items = [
@@ -552,6 +777,52 @@ export function buildSchemaForPath(pathname) {
           areaServed: { '@type': 'City', name: 'Coimbatore' }
         },
         buildBreadcrumbs(path, meta)
+      ]
+    };
+  }
+
+  if (meta.pageType === 'CaseStudyPage') {
+    const caseStudy = CASE_STUDY_SCHEMAS[path] || CASE_STUDY_SCHEMAS['/my-village-eco-rural-resort-digital-marketing-case-study'];
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          '@id': `${pageUrl}/#article`,
+          mainEntityOfPage: pageUrl,
+          headline: caseStudy.headline,
+          description: meta.description,
+          image: SITE_CONFIG.defaultOgImage,
+          inLanguage: SITE_CONFIG.inLanguage,
+          about: caseStudy.about,
+          author: {
+            '@type': 'Organization',
+            '@id': orgId,
+            name: SITE_CONFIG.brandName,
+            url: `${SITE_CONFIG.siteUrl}/`
+          },
+          publisher: {
+            '@type': 'Organization',
+            '@id': orgId,
+            name: SITE_CONFIG.brandName,
+            logo: {
+              '@type': 'ImageObject',
+              url: SITE_CONFIG.logoUrl
+            }
+          }
+        },
+        buildBreadcrumbs(path, meta),
+        {
+          '@type': 'FAQPage',
+          mainEntity: caseStudy.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: faq.answer
+            }
+          }))
+        }
       ]
     };
   }

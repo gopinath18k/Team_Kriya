@@ -1,6 +1,6 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './app.css';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import PageMetadata from './Component/PageMetadata';
 import Homee from './Component/Page1/Home/Home';
 import Navbare from './Component/Page1/navbar/navbar';
@@ -35,6 +35,10 @@ import VideoEditing from './Component/Page3/VideoEditing/VideoEditing';
 import GraphicDesign from './Component/Page3/GraphicDesign/GraphicDesign';
 import Videography from './Component/Page3/Videography/Videography';
 import DigitalMarketingCoimbatore from './Component/LocationSEO/DigitalMarketingCoimbatore';
+import MyVillageCaseStudy from './Component/Page4/CaseStudy/MyVillageCaseStudy';
+import SkyKaptureCaseStudy from './Component/Page4/CaseStudy/SkyKaptureCaseStudy';
+import HorizonBuildersCaseStudy from './Component/Page4/CaseStudy/HorizonBuildersCaseStudy';
+import SandnestCaseStudy from './Component/Page4/CaseStudy/SandnestCaseStudy';
 import NotFound from './Component/NotFound/NotFound';
 
 
@@ -75,6 +79,24 @@ function App() {
         <Route path="/blog/best-branding-company-in-coimbatore" element={<BestBrandingCompany/>} />
         <Route path="/blog/best-seo-services-in-coimbatore" element={<SEOServicesCoimbatore/>} />
         <Route path="/digital-marketing-company-in-coimbatore" element={<DigitalMarketingCoimbatore />} />
+        <Route path="/my-village-eco-rural-resort-digital-marketing-case-study" element={<MyVillageCaseStudy />} />
+        <Route
+          path="/resort-digital-marketing-case-study"
+          element={<Navigate to="/my-village-eco-rural-resort-digital-marketing-case-study" replace />}
+        />
+        <Route path="/sky-kapture-interior-design-digital-marketing-case-study" element={<SkyKaptureCaseStudy />} />
+        <Route
+          path="/interior-design-digital-marketing-case-study"
+          element={<Navigate to="/sky-kapture-interior-design-digital-marketing-case-study" replace />}
+        />
+        <Route
+          path="/horizon-builders-construction-architecture-digital-marketing-case-study"
+          element={<HorizonBuildersCaseStudy />}
+        />
+        <Route
+          path="/sandnest-consortium-architecture-interior-design-digital-marketing-case-study"
+          element={<SandnestCaseStudy />}
+        />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Arrow />
